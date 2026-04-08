@@ -1,0 +1,227 @@
+2021-10-08  Aidan Kehoe  <kehoea@parhasard.net>
+
+	* edict-morphology.el:
+	* edict-morphology.el (define-edict-rule-internal):
+	* edict-test.el:
+	Change long-obsolete old backquotes to new backquotes in these
+	files, programmatically with some help by hand to preserve
+	comments.
+
+2014-05-15  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.19 released.
+
+2014-05-15  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.18 released.
+
+2014-05-13  Jerry James  <james@xemacs.org>
+
+	* .cvsignore: Remove.
+	* .hgignore: New file.
+
+2009-10-02  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.17 released.
+
+2009-08-13  Aidan Kehoe  <kehoea@parhasard.net>
+
+	* edict-edit.el: 
+	Have compiled 21.4 code also work on XEmacs binaries with real
+	support for multiple values, by avoiding runtime calls to
+	#'values.
+
+2003-10-31  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.16 released.
+
+2003-08-05  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.15 released.
+
+2003-08-05  Stephen J. Turnbull  <stephen@xemacs.org>
+
+	* package-info.in: Style conformance for description.
+
+2003-07-02  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.14 released.
+
+2003-04-29  Stephen J. Turnbull  <stephen@xemacs.org>
+
+	* edict-update.el (edict-update): To do comment.
+	(edict-update-setup-stage): Handle local mirror properly.
+	(edict-update-cleanup-stage): Make comment describe reality.
+
+2003-03-09  Ben Wing  <ben@xemacs.org>
+
+	* Makefile (COMPATIBILITY_FLAGS):
+	* Makefile (compile): Removed.
+	* Makefile (binkit): Removed.
+	Delete explicit compile:: and binkit: rules.
+	Don't add custom-load.elc to the list of generated elc's.
+	Delete code to error when no Mule (now automatic).
+
+2002-12-07  Ville Skyttä  <scop@xemacs.org>
+
+	* .cvsignore: Remove files now handled automatically by CVS.
+
+2002-11-29  Ben Wing  <ben@xemacs.org>
+
+	* Makefile: Use `compile' instead of hard-coded `all'.
+	* Makefile.GNU (BATCH): New.  Use it.
+	* Makefile.GNU (.phony):
+	* Makefile.GNU (all):
+
+2002-10-15  Ville Skyttä  <scop@xemacs.org>
+
+	* Makefile (srckit): Remove.
+
+2002-01-30  Stephen J. Turnbull  <stephen@xemacs.org>
+
+	* edict-english.el:
+	* edict-japanese.el:
+	* edict.el:
+	Update version to 0.9.9.
+
+	* README:
+	* TODO:
+	* edict.el:
+	Change a couple of `FSF's to `GNU's.
+
+	* edict.el (edict-dictionary-path): Correct Customize initialization.
+
+	* Makefile (DATA_FILES): Add the 0.9.6 docs per README.
+
+2002-01-29  Stephen J. Turnbull  <stephen@xemacs.org>
+
+	* README: Update copyrights, version, create NEWS section.
+
+	* edict-edit.el: 
+	* edict-morphology.el:
+	Update version and copyrights (especially Bob Kerns).
+
+	* Makefile (EXTRA_SOURCES): Add Makefile.GNU so GNU Emacs users
+	can use the bindist package.
+	(DATA_FILES): Add README.
+
+	* edict-update.el (edict-update): Implement.  Improve docstring.
+
+	* edict.el (edict-dictionary-path): Fix docstring and Customize type.
+
+2002-01-28  Stephen J. Turnbull  <stephen@xemacs.org>
+
+	* dui.el (dl-indicator-string): Renamed to dl-mode-line-string.
+	(dl-mode-line-string): New name for dl-indicator-string.
+
+	(dui-method-alist): 
+	(dl-mode-hook): 
+	(dl-mode-prefix):
+	Conform to * convention for user variables.
+
+	(dl): New group.
+	(dl-mode-line-string): 
+	(dl-conflict-warning):
+	(dl-warn-conflict-verbosity):
+	(dui-warn-previously-registered-methods-p):
+	Easy Customizations done.
+
+	* edict-edit.el (*brackets-allowed-in-english*):
+	(edict-verbose-electric-henkan):
+	(edict-use-electric-henkan):
+	Easy Customizations done.
+
+	* edict-morphology.el (*edict-expand-string-trace*): Move to top.
+
+	* ts-mode.el (ts-mode-prefix):
+	(ts-mode-hook):
+	Conform to * convention for user variables.
+
+	(ts-conflict-warning):
+	(ts-warn-conflict-verbosity):
+	Easy Customizations done.
+
+2002-01-27  Stephen J. Turnbull  <stephen@xemacs.org>
+
+	* Makefile: Add copyright notice and update email address.
+
+	(ELCS):
+	(DATA_FILES):
+	edictj.demo is data, not source.
+
+	(GENERATED):
+	(all):
+	Handle custom-load.el.
+
+	* dui.el:
+	* dui-registry.el:
+	* edict-edit.el:
+	* edict-english.el:
+	* edict-japanese.el:
+	* edict-morphology.el:
+	* ts-mode.el:
+	Update copyright notice and email address.
+
+	* edict.el: Update Commentary, copyright notice, email address.
+
+	(edict-match-buffer): Add docstring.
+
+	(edict): New Custom group.
+	(edict-default-coding-system): 
+	(edict-user-dictionary): 
+	(edict-dictionary-path): 
+	(edict-dictionaries): 
+	(edict-buffer-name): 
+	(edict-match-buffer-name): 
+	(edict-warn-missing-dictionaries-p): 
+	(*edict-window-location*):
+	Customize.
+
+	(*edict-romaji-remaps*): Initialize, not setq; defvar -> defconst.
+
+	(edict-version-date):
+	(edict-version):
+	(*edict-file-begin-marker*):
+	(*edict-file-end-marker*):
+	(*edict-kanji-whitespace*): 
+	(*edict-eigo-whitespace*): 
+	(*edict-unreadable-error*): 
+	(*edict-unreadable-error*): 
+	Change defvars to defconsts.
+
+	* edict-update.el: New file.
+	(edict-update): New custom group.
+
+	* Makefile.GNU: Renamed from Makefile.FSF.
+
+2000-11-08  Steve Youngs  <youngs@xemacs.org>
+
+	* package-info.in (description): Add "MULE" to description.
+
+2000-10-05  Martin Buchholz  <martin@xemacs.org>
+
+	* *: Mega typo fix.
+
+2000-05-23  Karl M. Hegbloom  <karlheg@debian.org>
+
+	* Makefile: Use BUILD_WITHOUT_MULE rather than BUILD_MULE.
+
+1998-07-23  SL Baur  <steve@altair.xemacs.org>
+
+	* Makefile: Don't build if XEmacs/no-Mule.
+
+1998-06-29  SL Baur  <steve@altair.xemacs.org>
+
+	* package-info.in: Update provides.
+
+1998-06-01  SL Baur  <steve@altair.xemacs.org>
+
+	* Makefile (EXTRA_SOURCES): Remove obsoleted source files.
+
+1998-03-13  SL Baur  <steve@altair.xemacs.org>
+
+	* Created an XEmacs package
+
+	* edict.el:
+	* edict-test.el: Minimal patches to bytecompile under XEmacs 21.0.
+	Converted to ISO-2022-JP.
